@@ -21,6 +21,7 @@ env:
 
 jobs:
     checks:
+        timeout-minutes: 30
         name: Checks (Node ${{ matrix.node-version }})
         runs-on: ubuntu-latest
         strategy:
@@ -53,6 +54,7 @@ jobs:
               run: yarn docs:check
 
     tests:
+        timeout-minutes: 30
         name: Tests (Node ${{ matrix.node-version }})
         runs-on: ubuntu-latest
         strategy:
@@ -84,6 +86,7 @@ jobs:
                   if-no-files-found: error
 
     scan:
+        timeout-minutes: 30
         name: SonarCloud scan
         needs: tests
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
@@ -140,6 +143,7 @@ jobs:
                       });
 
     smoke-package:
+        timeout-minutes: 30
         name: Smoke package (Node ${{ matrix.node-version }})
         needs: [checks, tests]
         runs-on: ubuntu-latest
@@ -164,6 +168,7 @@ jobs:
               run: yarn smoke:package
 
     publish:
+        timeout-minutes: 30
         permissions:
           contents: read
           id-token: write

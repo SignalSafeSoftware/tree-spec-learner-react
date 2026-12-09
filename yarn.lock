@@ -187,9 +187,9 @@
     zod "^4.6.7"
 
 "@signalsafe/tree-spec@^0.4.1":
-  version "0.4.4"
-  resolved "https://registry.yarnpkg.com/@signalsafe/tree-spec/-/tree-spec-0.4.4.tgz#b9720c686a8753970f0b9cd8a5205ca4e737ce99"
-  integrity sha512-e3As4cqN2x+Tha3iRtce0FVgeLuwJ3Of16h492dCz6SIaoD7WgR1Intt1HjC9BZRhysx2ocVK5uonfw12J73Rw==
+  version "0.4.7"
+  resolved "https://registry.yarnpkg.com/@signalsafe/tree-spec/-/tree-spec-0.4.7.tgz#fd1d20b0fe9707a6cc3d0f4a8882104dce5ad42b"
+  integrity sha512-L5/k/AsM4w0McnZuTCBBDuYHRwws/I1R2MmNPL3XZRVqOeroq4Mklj/sXVuegOk4By9QebTYCx7jXo73FsZrBA==
 
 "@tybys/wasm-util@^0.10.3":
   version "0.10.5"
